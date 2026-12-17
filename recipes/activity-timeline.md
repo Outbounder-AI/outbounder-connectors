@@ -1,6 +1,6 @@
 # Keep outreach beside the contact
 
-**Applies to:** enabled, supported activity events in all four integrations.
+**Applies to:** enabled, supported activity events in all five integrations.
 
 1. Verify a contact is correctly linked to the destination CRM.
 2. Enable the desired activity types and applicable automatic-sync settings.
@@ -15,6 +15,7 @@
 | Attio | Note | Note |
 | Pipedrive | Email Activity | Note |
 | Streak | Box comment | Box comment |
+| Salesforce | Task | Task |
 
 5. Check body, direction, sender/recipient context, and the correct record link.
    An activity entry is evidence of logging, not independent delivery evidence.

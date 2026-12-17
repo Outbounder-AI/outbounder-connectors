@@ -1,8 +1,8 @@
 # Preserve CRM-maintained fields
 
-**Applies to:** all four integrations, with different controls.
+**Applies to:** all five integrations, with different controls.
 
-HubSpot, Attio, and Pipedrive expose mapping controls with per-field overwrite
+HubSpot, Attio, Pipedrive, and Salesforce expose mapping controls with per-field overwrite
 choices. Streak's contact update path fills blank fields rather than exposing the
 same general mapping UI. Do not assume every field and related object has an
 identical merge policy.

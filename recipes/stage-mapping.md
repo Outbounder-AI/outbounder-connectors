@@ -1,7 +1,7 @@
 # Map pipeline stages deliberately
 
 **Applies to:** HubSpot and Streak. This recipe makes no stage-sync claim for
-Attio or Pipedrive.
+Attio, Pipedrive, or Salesforce.
 
 ## HubSpot
 
