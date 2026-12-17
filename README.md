@@ -28,7 +28,6 @@ workspace and access to the destination CRM.
 | **Attio** | People and Companies | Notes on the matching records | [Attio guide](integrations/attio/README.md) |
 | **Pipedrive** | Persons and Organizations | Email Activities and LinkedIn Notes | [Pipedrive guide](integrations/pipedrive/README.md) |
 | **Streak** | Contacts and Organizations linked to pipeline Boxes | Comments on the Box | [Streak guide](integrations/streak/README.md) |
-
 | **Salesforce** | Contacts + Accounts, or Leads in Lead mode | Tasks for supported email and LinkedIn activity | [Salesforce guide](integrations/salesforce/README.md) |
 
 ## From prospect to CRM
@@ -44,8 +43,8 @@ flowchart LR
 
 This is an illustrated workflow, not a live sync-status indicator. Contact push
 and automatic activity logging have separate controls. Confirm activity coverage
-for your connected sending setup with a test record before enabling it broadly. In Salesforce Lead mode, the company is text on the
-Lead; a person push does not create an associated Account.
+for your connected sending setup with a test record before enabling it broadly.
+In Salesforce Lead mode, the company is text on the Lead; a person push does not create an associated Account.
 
 ## Compare capabilities
 
