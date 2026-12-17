@@ -4,7 +4,7 @@
 
 **Your outbound activity. In the CRM your team already uses.**
 
-Connect Outbounder to HubSpot, Attio, Pipedrive, and Streak.
+Connect Outbounder to HubSpot, Attio, Pipedrive, Streak, and Salesforce.
 
 [Choose your CRM](#choose-your-crm) · [Workflow recipes](#workflow-recipes) · [Examples](examples/README.md) · [Outbounder MCP](https://github.com/Outbounder-AI/outbounder-mcp)
 
@@ -28,6 +28,7 @@ workspace and access to the destination CRM.
 | **Attio** | People and Companies | Notes on the matching records | [Attio guide](integrations/attio/README.md) |
 | **Pipedrive** | Persons and Organizations | Email Activities and LinkedIn Notes | [Pipedrive guide](integrations/pipedrive/README.md) |
 | **Streak** | Contacts and Organizations linked to pipeline Boxes | Comments on the Box | [Streak guide](integrations/streak/README.md) |
+| **Salesforce** | Contacts + Accounts, or Leads in Lead mode | Tasks for supported email and LinkedIn activity | [Salesforce guide](integrations/salesforce/README.md) |
 
 ## From prospect to CRM
 
@@ -43,19 +44,20 @@ flowchart LR
 This is an illustrated workflow, not a live sync-status indicator. Contact push
 and automatic activity logging have separate controls. Confirm activity coverage
 for your connected sending setup with a test record before enabling it broadly.
+In Salesforce Lead mode, the company is text on the Lead; a person push does not create an associated Account.
 
 ## Compare capabilities
 
-| Capability | HubSpot | Attio | Pipedrive | Streak |
-| --- | --- | --- | --- | --- |
-| Connection | OAuth | OAuth | OAuth | API key |
-| Manual contact/company push | Yes | Yes | Yes | Yes, with a configured pipeline |
-| Configurable field mapping | Yes | Yes | Yes | Guided contact/company fields; no general mapping UI in this guide |
-| Supported email activity | Email engagement | Note | Email Activity | Box comment |
-| Supported LinkedIn activity | Note | Note | Note | Box comment |
-| Outbounder stage → CRM | Configurable contact property | Not documented | Not documented | Mapped Box stage |
-| CRM stage → Outbounder | Optional configured reverse sync | Not documented | Not documented | Not documented |
-| Automatic Deal creation | Not covered | Not covered | Not covered | Uses Boxes rather than Deals |
+| Capability | HubSpot | Attio | Pipedrive | Streak | Salesforce |
+| --- | --- | --- | --- | --- | --- |
+| Connection | OAuth | OAuth | OAuth | API key | OAuth; production or sandbox |
+| Manual contact/company push | Yes | Yes | Yes | Yes, with a configured pipeline | Yes; Contact + Account or Lead mode |
+| Configurable field mapping | Yes | Yes | Yes | Guided contact/company fields; no general mapping UI in this guide | Yes, with writable-field checks |
+| Supported email activity | Email engagement | Note | Email Activity | Box comment | Task |
+| Supported LinkedIn activity | Note | Note | Note | Box comment | Task |
+| Outbounder stage → CRM | Configurable contact property | Not documented | Not documented | Mapped Box stage | Not documented |
+| CRM stage → Outbounder | Optional configured reverse sync | Not documented | Not documented | Not documented | Not documented |
+| Automatic Deal creation | Not covered | Not covered | Not covered | Uses Boxes rather than Deals | Opportunities not covered |
 
 “Not documented” means this package makes no support claim. It does not promise
 feature parity. See the integration guide for prerequisites and limitations.
@@ -67,7 +69,8 @@ they are not a certification that every deployed workspace has every capability.
 1. Open **Settings → Integrations** in Outbounder and connect your CRM.
 2. Follow its guide to choose the destination, mapping, and tracking settings.
 3. Push one approved test contact from People or Inbox.
-4. Open the resulting CRM record. Verify identity, company association, and fields.
+4. Open the resulting CRM record. Verify identity, company association (or Company
+   text in Salesforce Lead mode), and fields.
 5. Check one supported activity on that same record before expanding the rollout.
 
 Use your CRM's own permissions to limit who can connect or change records.
@@ -78,10 +81,10 @@ synthetic and safe to inspect without connecting a CRM.
 
 | Outcome | Recipe | Applies to |
 | --- | --- | --- |
-| Hand qualified prospects to sales | [Qualified prospect handoff](recipes/qualified-prospect-handoff.md) | All four integrations |
-| Keep the conversation beside the contact | [Activity timeline](recipes/activity-timeline.md) | Supported activities in all four integrations |
+| Hand qualified prospects to sales | [Qualified prospect handoff](recipes/qualified-prospect-handoff.md) | All five integrations |
+| Keep the conversation beside the contact | [Activity timeline](recipes/activity-timeline.md) | Supported activities in all five integrations |
 | Keep pipeline stages aligned | [Stage mapping](recipes/stage-mapping.md) | HubSpot and Streak, with different directions |
-| Preserve CRM-maintained data | [Protect existing fields](recipes/protect-existing-fields.md) | All four; controls differ |
+| Preserve CRM-maintained data | [Protect existing fields](recipes/protect-existing-fields.md) | All five; controls differ |
 
 ## Explore the examples
 

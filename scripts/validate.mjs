@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const failures = [];
-const providers = ['hubspot', 'attio', 'pipedrive', 'streak'];
+const providers = ['hubspot', 'attio', 'pipedrive', 'streak', 'salesforce'];
 async function exists(path) {
   try { return (await stat(path)).isFile(); } catch { return false; }
 }
@@ -64,5 +64,5 @@ if (failures.length) {
   for (const failure of failures) console.error(failure);
   process.exitCode = 1;
 } else {
-  console.log(`Validated ${providers.length} guides, five synthetic JSON fixtures, mapping sources, and local Markdown file links.`);
+  console.log(`Validated ${providers.length} guides, ${providers.length + 1} synthetic JSON fixtures, mapping sources, and local Markdown file links.`);
 }

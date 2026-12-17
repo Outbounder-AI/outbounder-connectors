@@ -7,6 +7,7 @@ suffix. No file contains credentials, account identifiers, or customer data.
 - [hubspot.json](hubspot.json): Contact and Company mapping concepts.
 - [attio.json](attio.json): Person and Company mapping concepts.
 - [pipedrive.json](pipedrive.json): Person and Organization mapping concepts.
+- [salesforce.json](salesforce.json): alternative Contact + Account and Lead mappings.
 - [streak.json](streak.json): Contact, Organization, Box, and comment concepts.
 
 These are documentation fixtures, not a connector SDK, import format, or CRM API

@@ -9,6 +9,8 @@
 | Contact push succeeds but activity is missing | Check tracking switches, eligible events, destination and audience rules, and support for the connected sending setup. |
 | Attio Person note exists but Company note is missing | Check company association and the result for the separate company-note write. |
 | Streak has a Contact but no expected Box | Check team/pipeline access, routing, Box scope, and creation mode. |
+| Salesforce push is rejected | Review health, object permissions, required fields, validation/duplicate rules, and allowed picklist values. Reconcile ambiguous matches rather than bypassing rules. |
+| Salesforce created a Lead rather than a Contact | Check the workspace person mode. Changing mode does not convert existing records. |
 | Stage did not move | Verify the configured direction, record type, destination mapping, and integration-specific support. |
 | A timeout left an uncertain result | Inspect the CRM record and activity before retrying; do not delete records or clear sync state to force a replay. |
 | Old activity did not appear | Check whether that integration and push path support backfill; enabling tracking is not a universal history replay. |

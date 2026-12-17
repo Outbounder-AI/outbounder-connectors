@@ -10,7 +10,7 @@ with credentials and customer data excluded from every frame.
 | --- | --- | --- |
 | 0–8 seconds | One qualified test contact in Outbounder | “Your sales team needs this prospect in its CRM.” |
 | 8–18 seconds | The configured connection and mapping | “Choose the destination and keep your CRM-maintained fields.” |
-| 18–30 seconds | Push the contact and open the resulting CRM record | “The contact and company are linked in the CRM.” |
+| 18–30 seconds | Push the contact and open the resulting CRM record | “The prospect is in the CRM with company context.” |
 | 30–40 seconds | An already logged, supported test activity | “The conversation context is beside the record.” |
 | 40–45 seconds | The relevant integration guide | “Start with one record, then expand your rollout.” |
 
@@ -29,6 +29,10 @@ Only describe a recording as verified after observing the actual result.
 - **Streak:** show the pipeline Box with linked Contact/Organization and an activity
   comment. Demonstrate its mapped stage only after configuring the mapping.
 
+- **Salesforce:** show the connected environment and person mode, then either a
+  Contact linked to an Account or a Lead with Company text. Finish on a supported
+  activity Task. Do not imply the push created an Opportunity or converted a Lead.
+
 ## Website-ready introductions
 
 | Integration | Heading | Supporting copy |
@@ -36,6 +40,7 @@ Only describe a recording as verified after observing the actual result.
 | HubSpot | Bring outbound context into HubSpot | Push qualified contacts and companies, then log supported outreach on the contact timeline. |
 | Attio | Keep prospect context in Attio | Bring people, companies, and supported outreach notes into your team's workspace. |
 | Pipedrive | Hand prospects to your Pipedrive team | Push contact and organization records with supported email activities and LinkedIn notes. |
+| Salesforce | Bring outbound context into Salesforce | Push Contacts and Accounts or Leads, with supported outreach logged as Tasks. |
 | Streak | Put outbound follow-up in your Streak pipeline | Link contacts and companies to Boxes and log supported activity as comments. |
 
 Pair each introduction with its [integration guide](../README.md#choose-your-crm),
