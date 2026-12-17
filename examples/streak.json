@@ -1,0 +1,33 @@
+{
+  "example_only": true,
+  "format": "descriptive-mapping-not-api-payload",
+  "integration": "streak",
+  "input": "contact.json",
+  "mappings": [
+    {
+      "source": "person.first_name",
+      "destination": "Contact.givenName"
+    },
+    {
+      "source": "person.last_name",
+      "destination": "Contact.familyName"
+    },
+    {
+      "source": "person.email",
+      "destination": "Contact.emailAddresses"
+    },
+    {
+      "source": "person.title",
+      "destination": "Contact.title"
+    },
+    {
+      "source": "company.name",
+      "destination": "Organization.name"
+    },
+    {
+      "source": "company.website",
+      "destination": "Organization.domains (normalized)"
+    }
+  ],
+  "activity_representation": "Box comment"
+}

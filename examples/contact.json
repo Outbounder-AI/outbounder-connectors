@@ -1,0 +1,14 @@
+{
+  "example_only": true,
+  "person": {
+    "first_name": "Alex",
+    "last_name": "Morgan",
+    "email": "alex@northstar.example",
+    "title": "VP Sales"
+  },
+  "company": {
+    "name": "Northstar Example",
+    "website": "https://northstar.example",
+    "hq_location": "London, United Kingdom"
+  }
+}
